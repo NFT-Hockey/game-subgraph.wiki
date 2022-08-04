@@ -6,13 +6,17 @@ referrer_id сейчас не используем.
 type GameId = u64;
 
 Log: 
+
 (game_id, (account_id, opponent_id)
+
 For example: (54, ("parh.testnet", "nft.testnet"))
 
 ### **Generate event**
+
 pub fn generate_event(&mut self, game_id: GameId);
 
 Logs:
+
 1) Generated event:
 pub struct Event {
     pub(crate) player_with_puck: Option<(UserId, TokenId)>,
