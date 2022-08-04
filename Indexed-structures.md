@@ -19,6 +19,7 @@ Logs:
 1) Generated event:
 
 pub struct Event {
+
     pub(crate) player_with_puck: Option<(UserId, TokenId)>,
 
     pub(crate) action: ActionTypes,
@@ -30,6 +31,7 @@ pub struct Event {
     pub(crate) user1: UserInfo,
 
     pub(crate) user2: UserInfo,
+
 }
 
 2) Stop game(The game to be removed from the list of available games):
