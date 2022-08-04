@@ -6,9 +6,9 @@ referrer_id сейчас не используем.
 
 type GameId = u64;
 
-Log: (game_id, (account_id, opponent_id)
+Log: {"game_id": game_id, "account_id": account_id, "opponent_id": opponent_id}
 
-For example: (54, ("parh.testnet", "nft.testnet"))
+For example: {"game_id": 54, "account_id": parh.testnet, "opponent_id": nft.testnet}
 
 ### **Generate event**
 
