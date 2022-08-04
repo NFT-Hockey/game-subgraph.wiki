@@ -5,9 +5,7 @@ referrer_id сейчас не используем.
 
 type GameId = u64;
 
-Log: 
-
-(game_id, (account_id, opponent_id)
+Log: (game_id, (account_id, opponent_id)
 
 For example: (54, ("parh.testnet", "nft.testnet"))
 
