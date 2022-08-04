@@ -18,6 +18,8 @@ Logs:
 
 1) Generated event:
 
+Log: 
+
 pub struct Event {
 
     pub(crate) player_with_puck: Option<(UserId, TokenId)>,
@@ -36,13 +38,13 @@ pub struct Event {
 
 2) Stop game(The game to be removed from the list of available games):
 
-game_id
+Log: game_id
 
 For example: 54
 
 3) Reward:
 
-(game_id, (winner_id, winner_reward))
+Log: (game_id, (winner_id, winner_reward))
 
 For example: (54, ("parh.testnet", "1000000000000000000000000"))
 
