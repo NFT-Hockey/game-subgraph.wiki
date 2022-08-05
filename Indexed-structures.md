@@ -1,6 +1,8 @@
 ### **AvailableGames**
 
+```rust
 pub fn start_game(&mut self, opponent_id: AccountId, referrer_id: Option<AccountId>) -> GameId;
+```
 
 referrer_id сейчас не используем.
 
@@ -13,7 +15,9 @@ For example: {"game_id": 54, "account_id": parh.testnet, "opponent_id": nft.test
 
 ### **Generate event**
 
-pub fn generate_event(&mut self, game_id: GameId);
+```rust
+pub fn generate_event(&mut self, game_id: GameId)
+```
 
 Logs:
 
