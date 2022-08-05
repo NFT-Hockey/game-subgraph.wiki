@@ -8,9 +8,15 @@ referrer_id сейчас не используем.
 
 type GameId = u64;
 
-Log: {"game_id": game_id, "account_id": account_id, "opponent_id": opponent_id}
+Log: 
+```
+{"game_id": game_id(int), "account_id": "<account_id>", "opponent_id": "<opponent_id>"}
+```
 
-For example: {"game_id": 54, "account_id": parh.testnet, "opponent_id": nft.testnet}
+For example: 
+```json
+{"game_id": 54, "account_id": "parh.testnet", "opponent_id": "nft.testnet"}
+```
 
 
 ### **Generate event**
@@ -19,13 +25,13 @@ For example: {"game_id": 54, "account_id": parh.testnet, "opponent_id": nft.test
 pub fn generate_event(&mut self, game_id: GameId)
 ```
 
-Logs:
+Log:
 
-{"generated_event": Event, "stop_game": game_id(int) | null, "winner_id": winner_id(String) | null, "reward": String}
+`{"generated_event": Event, "stop_game": game_id(int) | null, "winner_id": winner_id(String) | null, "reward": String}`
 
 Examples: 
-- {"generated_event": {...}, "stop_game": 54, "winner_id": "parh.testnet", "reward": "1000000000000000000000000"}
-- {"generated_event": {...}, "stop_game": null, "winner_id": null, "reward": "2000000000000000000000000"}
+- `{"generated_event": {...}, "stop_game": 54, "winner_id": "parh.testnet", "reward": "1000000000000000000000000"}`
+- `{"generated_event": {...}, "stop_game": null, "winner_id": null, "reward": "2000000000000000000000000"}`
 
 ```rust
 pub struct Event {
