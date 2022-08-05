@@ -11,7 +11,7 @@ type GameId = u64;
 
 Log: 
 ```
-{"game": Game, "game_id": game_id(int), "account_id": "<account_id>", "opponent_id": "<opponent_id>"}
+{"game": Game, "game_id": game_id(int)}
 ```
 
 For example: 
