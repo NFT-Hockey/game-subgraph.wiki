@@ -10,16 +10,20 @@ Log: {"game_id": game_id, "account_id": account_id, "opponent_id": opponent_id}
 
 For example: {"game_id": 54, "account_id": parh.testnet, "opponent_id": nft.testnet}
 
+
 ### **Generate event**
 
 pub fn generate_event(&mut self, game_id: GameId);
 
 Logs:
 
-1) Generated event:
+{"generated_event": Event, "stop_game": game_id(int) | null, "winner_id": winner_id(String) | null, "reward": String}
 
-Log: 
+Examples: 
+- {"generated_event": {...}, "stop_game": 54, "winner_id": "parh.testnet", "reward": "1000000000000000000000000"}
+- {"generated_event": {...}, "stop_game": null, "winner_id": null, "reward": "2000000000000000000000000"}
 
+```rust
 pub struct Event {
 
     pub(crate) player_with_puck: Option<(UserId, TokenId)>,
@@ -35,17 +39,6 @@ pub struct Event {
     pub(crate) user2: UserInfo,
 
 }
-
-2) Stop game(The game to be removed from the list of available games):
-
-Log: game_id
-
-For example: 54
-
-3) Reward:
-
-Log: (game_id, (winner_id, winner_reward))
-
-For example: (54, ("parh.testnet", "1000000000000000000000000"))
+```
 
 
