@@ -1,7 +1,7 @@
 ### **AvailableGames**
 
-rust
-```
+
+```rust
 pub fn start_game(&mut self, opponent_id: AccountId, referrer_id: Option<AccountId>) -> GameId;
 ```
 
@@ -19,8 +19,8 @@ For example:
 {"game_id": 54, "account_id": "parh.testnet", "opponent_id": "nft.testnet"}
 ```
 
-rust
-```
+
+```rust
 pub struct Game {
     pub(crate) user1: UserInfo,
     pub(crate) user2: UserInfo,
