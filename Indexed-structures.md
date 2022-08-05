@@ -1,6 +1,7 @@
 ### **AvailableGames**
 
-```rust
+rust
+```
 pub fn start_game(&mut self, opponent_id: AccountId, referrer_id: Option<AccountId>) -> GameId;
 ```
 
