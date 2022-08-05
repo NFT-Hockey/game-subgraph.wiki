@@ -16,12 +16,13 @@ Log:
 
 For example: 
 ```json
-{"Game": {...}, "game_id": 54}
+{"Game": {}}
 ```
 
 
 ```rust
 pub struct Game {
+    pub(crate) game_id: GameId,
     pub(crate) user1: UserInfo,
     pub(crate) user2: UserInfo,
     pub(crate) reward: TokenBalance,
