@@ -42,7 +42,7 @@ pub fn generate_event(&mut self, game_id: GameId)
 
 Log:
 
-`{"generated_event": Event, "stop_game": game_id(int) | null, "winner_id": winner_id(String) | null, "reward": String}`
+`{"generated_event": Event | null, "stop_game": game_id(int) | null, "winner_id": winner_id(String) | null, "reward": String | null}`
 
 Examples: 
 - `{"generated_event": {...}, "stop_game": 54, "winner_id": "parh.testnet", "reward": "1000000000000000000000000"}`
