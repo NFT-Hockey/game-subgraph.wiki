@@ -16,7 +16,7 @@ Log:
 
 For example: 
 ```json
-{"Game": {..}, "game_id": 54}
+{"Game": {...}, "game_id": 54}
 ```
 
 
