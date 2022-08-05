@@ -18,6 +18,20 @@ For example:
 {"game_id": 54, "account_id": "parh.testnet", "opponent_id": "nft.testnet"}
 ```
 
+rust
+```
+pub struct Game {
+    pub(crate) user1: UserInfo,
+    pub(crate) user2: UserInfo,
+    pub(crate) reward: TokenBalance,
+    pub(crate) winner_index: Option<usize>,
+    pub(crate) last_event_generation_time: Timestamp,
+    pub(crate) player_with_puck: Option<(UserId, TokenId)>,
+    pub(crate) zone_number: i8,
+    pub(crate) turns: u128,
+    pub(crate) last_action: ActionTypes,
+}
+```
 
 ### **Generate event**
 
@@ -50,5 +64,6 @@ pub struct Event {
 
 }
 ```
+
 
 
