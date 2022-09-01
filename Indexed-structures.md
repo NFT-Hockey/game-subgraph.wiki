@@ -2,7 +2,7 @@
 
 
 ```rust
-pub fn start_game(&mut self, opponent_id: AccountId, referrer_id: Option<AccountId>) -> GameId;
+pub fn make_available(&mut self, config: GameConfig) 
 ```
 
 referrer_id сейчас не используем.
