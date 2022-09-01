@@ -4,11 +4,7 @@
 ```rust
 pub fn make_available(&mut self, config: GameConfig) 
 ```
-
-referrer_id сейчас не используем.
-
-type GameId = u64;
-
+Если нет лога -> просто записываем юзера как available (не забудь про deposit)
 Log: 
 ```
 {"game": Game}
