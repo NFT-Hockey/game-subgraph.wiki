@@ -5,6 +5,7 @@
 pub fn make_available(&mut self, config: GameConfig) 
 ```
 Если нет лога -> просто записываем юзера как available (не забудь про deposit)
+
 Log: 
 ```
 {"game": Game}
